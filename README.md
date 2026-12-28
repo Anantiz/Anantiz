@@ -6,34 +6,16 @@ I'm strongest in Python backends, and I'm **open to work**, remote included.
 
 ## What I've worked on
 
-**[Vadehor](https://vadehor.app)** · personal project, 2026<br>
-A map of what's on near you in Alsace, built from open data. I took it from idea to live site alone in weeks. AI agents wrote most of the code; I wrote the specs, reviewed the work and made the decisions.
-
-**Menu planning for a Swiss catering company** · freelance, 2026<br>
-The only engineer, brought in before the problem was even defined. I modeled what to optimize and under which constraints, turned public food datasets into one usable source, and built a prototype constraint solver.
-
-**[Majoria](https://playground.anantiz.com/)** · co-founder and lead engineer, 2025<br>
-An AI phone receptionist for restaurants. The LLM listens and phrases, but a decision graph in code makes every decision, so each booking can be audited. The link opens a demo.
-
-## The quantum one ⚛️
-
-**[42_Quantum](https://github.com/Anantiz/42_Quantum)** · Python, Qiskit, IBM Quantum
-
-I spent six weeks learning quantum computing: the same lecture five times, and about 40 pages of maths by hand. I came out with:
-
-- **Grover's search**, run on a real IBM quantum computer
-- **Deutsch-Jozsa** and **Simon's algorithm**, run on a simulator
-- Notebooks that explain the theory next to the code
-
-I also sent IBM a 12-qubit circuit that came out 741,699 layers deep. The sensible limit is around a thousand. It did not run.
-
-I'm still mad at NP.
+- **[Vadehor](https://vadehor.app)**: a map of what's on near you in Alsace. Built solo in weeks, with AI agents.
+- **Menu planning for a Swiss catering company**: freelance, from a fuzzy problem to a prototype solver.
+- **[Majoria](https://playground.anantiz.com/)**: an AI phone receptionist for restaurants. I co-founded it.
 
 ## Code you can read
 
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [moo-moo-meadows](https://github.com/Anantiz/moo-moo-meadows) | A data case study: could ordinary analytics have caught a real scoring glitch in a crypto exchange? Yes, but only with a clean baseline. | Python, TypeScript |
+| [Quantum](https://github.com/Anantiz/42_Quantum) | Grover's search, run on a real IBM quantum computer, plus two more algorithms on a simulator. I also sent IBM a circuit 741,699 layers deep. It did not run. Still mad at NP. | Python, Qiskit |
 | [ScriptAI](https://github.com/Anantiz/ScriptAIServer) | Researches a topic on the web, drafts a short-video script in several versions, then merges the best parts | Python, FastAPI, Docker |
 | [LinkedIn Page Extractor](https://github.com/Anantiz/LinkedinExractBrowserExtension) | Turns the LinkedIn page you have open into clean Markdown or JSON. I found out AI can build me a browser extension in minutes, so now I have one. | TypeScript, Claude |
 | [Webserv](https://github.com/Anantiz/42_Webserv) | An HTTP/1.1 server with no external libraries: non-blocking I/O, CGI, nginx-style config. I read the whole RFC so you don't have to. Team of two. | C++98 |
