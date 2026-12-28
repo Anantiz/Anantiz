@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Antoine Urban. I build backends, data pipelines and AI products, end to end." src="assets/banner-light.svg" width="100%">
-</picture>
-
 Hey, I'm Antoine, a software engineer in Strasbourg, France. Hand me a fuzzy problem and I'll model it, find the data and ship a first version that works.
 
 I'm strongest in Python backends, and I'm **open to work**, remote included.
