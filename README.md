@@ -2,7 +2,7 @@ Hey, I'm Antoine, a software engineer in Strasbourg, France. Hand me a fuzzy pro
 
 I'm strongest in Python backends, and I'm **open to work**, remote included.
 
-[Website](https://anantiz.com) · [LinkedIn](https://www.linkedin.com/in/antoine-urban-196603233) · [contact@anantiz.com](mailto:contact@anantiz.com)
+[Website](https://anantiz.com) · [LinkedIn](https://www.linkedin.com/in/antoine-urban-196603233) · [antoine@anantiz.com](mailto:antoine@anantiz.com)
 
 ## What I've worked on
 
