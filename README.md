@@ -21,6 +21,7 @@ I'm strongest in Python backends, and I'm **open to work**, remote included.
 | [Webserv](https://github.com/Anantiz/42_Webserv) | An HTTP/1.1 server with no external libraries: non-blocking I/O, CGI, nginx-style config. I read the whole RFC so you don't have to. Team of two. | C++98 |
 | [Minishell](https://github.com/Anantiz/42_Minishell) | A bash-like shell with a lexer, a parser and an interpreter. Team of two. We already had bash, yes. | C |
 | [Multilayer Perceptron](https://github.com/Anantiz/42_Multilayer_Perceptron) | A neural network written from scratch, on my own matrix library | C++, Python |
+| [Ready Set Bool](https://github.com/Anantiz/42_Ready_set_bool) | Boolean algebra from scratch, from adding numbers with only bitwise operations up to a naive SAT solver. Also how I learned Rust. I now believe in witchcraft. | Rust |
 | [Learn2Slither](https://github.com/Anantiz/42_Learn2Slither) | Two AIs learn to play Snake. Maurice, a Q-table, is a good student. Kevin, a neural network, is not. | Python, PyTorch |
 
 ## Tools I use
